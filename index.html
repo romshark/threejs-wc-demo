@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Levitating Rocks</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/",
+        "lil-gui": "https://cdn.jsdelivr.net/npm/lil-gui@0.20.0/dist/lil-gui.esm.min.js"
+      }
+    }
+  </script>
+</head>
+<body>
+  <levitating-rocks>
+    <levitating-rock form="spire" seed="7"></levitating-rock>
+    <levitating-rock form="boulder" material="basalt" seed="21" x="-3.3" y="-1.1" z="-0.8" scale="0.6" drift="0.15"></levitating-rock>
+    <levitating-rock form="shard" material="glass" seed="5" peaks="3" grooves="0" grit="0" melt="0.1"
+                     x="3.1" y="1" z="-0.6" scale="0.55" lean="-14"></levitating-rock>
+    <levitating-rock form="block" material="ice" seed="11" chunks="2" melt="0.4" grooves="0" grit="0" crack="0.4"
+                     x="2.9" y="-1.6" z="0.8" scale="0.5" drift="0.2"></levitating-rock>
+    <levitating-rock form="slab" material="copper" seed="3" peaks="3" chunks="1" x="-2.9" y="1.7" z="-1.4" scale="0.5"
+                     interactive="false"></levitating-rock>
+  </levitating-rocks>
+
+  <script type="module" src="levitating-rocks.js"></script>
+
+  <!-- Demo control panel (not needed to use the component) -->
+  <script type="module" src="controls.js"></script>
+</body>
+</html>

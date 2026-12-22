@@ -1,0 +1,25 @@
+/* Shadow-DOM styles for <levitating-rocks>. */
+
+:host {
+  display: block;
+  position: relative;
+  overflow: hidden;
+  touch-action: none;
+  user-select: none;
+  /* set from .params by the component; the scene draws the same gradient */
+  --bg-inner: #2a2a2e;
+  --bg-mid: #17171a;
+  --bg-outer: #0b0b0c;
+  background: radial-gradient(110% 85% at 50% 45%, var(--bg-inner) 0%, var(--bg-mid) 48%, var(--bg-outer) 100%);
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  cursor: grab;
+  opacity: 0;
+  transition: opacity 1.8s ease;
+}
+
+canvas.ready { opacity: 1; }
