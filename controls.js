@@ -350,7 +350,7 @@ async function measureBundle() {
     const raw = await (await fetch(url)).arrayBuffer();
     const gz = await new Response(new Blob([raw]).stream().pipeThrough(new CompressionStream('gzip'))).arrayBuffer();
     const name = decodeURIComponent(new URL(url).pathname.split('/').pop() || 'index.html');
-    const group = /three/.test(url) ? 'three.js' : /lil-gui|style\.css|controls\.js|\.html$|\/$/.test(url) ? 'demo page' : 'component';
+    const group = /\/npm\/three@/.test(url) ? 'three.js' : /lil-gui|style\.css|controls\.js|\.html$|\/$/.test(url) ? 'demo page' : 'component';
     return { name, group, raw: raw.byteLength, gzip: gz.byteLength };
   }));
   const groups = ['component', 'three.js', 'demo page'];
