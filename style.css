@@ -1,5 +1,11 @@
 html, body { margin: 0; height: 100%; background: #0b0b0c; overflow: hidden; }
 levitating-rocks { position: fixed; inset: 0; }
+
+/* Link to the repository, bottom left */
+.repo-link { position: fixed; left: 14px; bottom: 12px; z-index: 1; display: flex; align-items: center; gap: 6px;
+             font: 12px/1 system-ui, sans-serif; color: #6f6f77; text-decoration: none; transition: color 0.2s; }
+.repo-link:hover, .repo-link:focus-visible { color: #ff5a1f; }
+.repo-link svg { fill: currentColor; }
 body .lil-gui {
   --background-color: rgba(16, 16, 18, 0.86);
   --title-background-color: rgba(28, 28, 31, 0.95);
